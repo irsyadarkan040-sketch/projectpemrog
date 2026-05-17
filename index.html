@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YSL Perfume - Purchase Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            YSL <span>Perfume</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Collection</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Help</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <button class="btn-signin">Login</button>
+            <button class="btn-signout">Logout</button>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="form-box">
+
+            <div class="tab-navigation">
+                <div class="tab-item active" id="tab-1-nav">Product Order</div>
+                <div class="tab-item" id="tab-2-nav">Customer Data</div>
+                <div class="tab-indicator"></div>
+            </div>
+
+            <!-- STEP 1 -->
+            <div id="step-1" class="form-step">
+                <div class="sso-header">
+                    <div class="its-brand">
+                        <span class="logo-text-its">YSL</span> 
+                        <span class="sub-text-its">Yves Saint Laurent<br>Fragrance Store</span>
+                    </div>
+                    <div class="myits-brand">
+                        <span class="myits-text">Luxury</span>
+                        <span class="sso-text">perfume shop</span>
+                    </div>
+                </div>
+
+                <form id="form-step-1">
+                    <div class="input-group">
+                        <input type="text" id="product" placeholder="YSL Perfume (contoh: Libre / Y / Black Opium)" required>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="number" id="qty" placeholder="Quantity" required>
+                    </div>
+
+                    <button type="button" id="btn-next" class="btn-next">Next</button>
+                </form>
+
+                <div class="sso-footer">
+                    <a href="#" class="forgot-link">Promo Code</a>
+                    <a href="#" class="lang-link">EN</a>
+                </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div id="step-2" class="form-step hidden">
+                <h1>Customer Information</h1>
+
+                <form id="signupForm">
+                    <input type="text" id="nama" placeholder="Full Name" required>
+                    <input type="text" id="alamat" placeholder="Address" required>
+                    <input type="text" id="phone" placeholder="Phone Number" required>
+                    <input type="email" id="email" placeholder="Email" required>
+
+                    <button type="submit" class="btn-register">Buy Now</button>
+                </form>
+
+                <p class="back-link"><a href="#" id="btn-back">← Back</a></p>
+            </div>
+
+            <div id="result" class="hidden"></div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
